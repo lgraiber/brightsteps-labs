@@ -76,7 +76,7 @@
     <p class="meta">BrightSteps Labs, LLC</p>
 
     <p>Parents can choose to get a text message from Benny's Encouragements when their child sends an urgent Help request.</p>
-    <div class="preview-note" id="previewNote"><strong>Preview.</strong> This page shows the text-alert opt-in as it will appear to parents in Benny's Encouragements, in parent Settings. Text alerts are not turned on yet. This preview does not sign anyone up and does not collect or send phone numbers.</div>
+    <div class="preview-note" id="previewNote">This is the opt-in form parents see in the Benny's Encouragements app, under parent Settings.</div>
 
     <form class="optin" id="optinForm" action="#" method="get" autocomplete="off" novalidate aria-describedby="previewNote">
       <h2>Turn on text alerts</h2>
@@ -97,11 +97,11 @@
       </div>
 
       <button class="btn" type="submit">Yes, sign me up</button>
-      <p class="form-status" id="formStatus" role="status">This is a preview. Nothing was sent, and no phone number was saved.</p>
+      <p class="form-status" id="formStatus" role="status">To turn on text alerts, open Benny's Encouragements and go to parent Settings.</p>
     </form>
 
     <div class="steps">
-      <h2>How text alerts will work</h2>
+      <h2>How text alerts work</h2>
       <ul>
         <li>In parent Settings, the parent turns on text alerts and enters their mobile number.</li>
         <li>The parent checks the consent box, which starts unchecked.</li>
@@ -119,7 +119,7 @@
 </main>
 
 <script>
-  // Preview only: never submit, never send or store the phone number.
+  // Sign-up happens in the app's parent Settings; this page does not store phone numbers.
   document.getElementById('optinForm').addEventListener('submit', function (e) {
     e.preventDefault();
     document.getElementById('formStatus').style.display = 'block';
